@@ -1,8 +1,8 @@
 
 **Data ：** 
-![Total Stars](https://img.shields.io/badge/Total_Stars-328-F8D866?logo=github) 
-![Total Forks](https://img.shields.io/badge/Total_Forks-53-7FAEE2?logo=github) 
-![Total Downloads](https://img.shields.io/badge/Total_Downloads-6437-55C181?logo=github)
+![Total Stars](https://img.shields.io/badge/Total_Stars-333-F8D866?logo=github) 
+![Total Forks](https://img.shields.io/badge/Total_Forks-54-7FAEE2?logo=github) 
+![Total Downloads](https://img.shields.io/badge/Total_Downloads-6518-55C181?logo=github)
 
 **Interested in：** 
 ![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white) 
